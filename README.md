@@ -1,26 +1,26 @@
-<img src="assets/header.svg" width="100%" alt="DanSha007. API gateways, document tools, cloud.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tower-night.svg"><img src="assets/tower-day.svg" width="100%" alt="An animated cutaway tower. Finished floors: control room, PDF workshop, API gateway, tool room. Four floors above are under construction, one for each 2027 goal, with a Top 1% flag on the roof."></picture>
 
-I work on the parts of software people only notice when they break: the gateway in front of an API, the query that explains last night's errors, the PDF that has to open the same way everywhere.
+The bottom of this tower is what I do today. The top is 2027, and it's still scaffolding. The flag says top 1% because that's the height I'm building to.
 
-By day that means Azure API Management. After hours I'm building a PDF editor.
+## Floor by floor
 
-## On the bench
+**Control room.** When an API starts failing, I go through the logs with KQL until I can say what broke, and when.
 
-**PDF editor.** Edits text in place on the page, fills forms in batches from a CSV, and compares two versions side by side. Every save becomes a new revision, so the original file is never overwritten. FastAPI and React, with more than 200 backend tests. The code is private for now; opening part of it is the first goal below.
+**PDF workshop.** My own project: an editor that changes text directly on the page, fills forms in batches from a CSV, and compares versions side by side. Every save is a new revision, so the original is never overwritten. It has more than 200 backend tests and is private for now.
 
-## The year
+**API gateway.** Azure API Management: who gets in, what they can call, and what happens to a bad request.
 
-<img src="assets/year.svg" width="100%" alt="2027 goals: open-source one part of the PDF editor by March, 12 merged pull requests in other projects, 6 technical posts, 100 stars on one repository.">
+**Tool room.** Python, FastAPI, React, TypeScript, PowerShell and Cloudflare.
 
-Top 1% is the target. A bar only moves when something ships.
+## Under construction
 
-## What I reach for
+| Floor | What finishes it | Due |
+|:--|:--|:--|
+| Release | One part of the PDF editor, open source | March 2027 |
+| Write | 6 posts on API gateways and KQL | October 2027 |
+| Contribute | 12 merged pull requests in projects I don't own | December 2027 |
+| Reach | 100 stars on a single repository | December 2027 |
 
-| | |
-|:--|:--|
-| **APIs** | Azure API Management, policy XML, OpenAPI, Postman |
-| **Finding faults** | Application Insights, KQL |
-| **Building** | Python, FastAPI, TypeScript, React |
-| **Shipping** | Cloudflare Pages and Workers, PowerShell |
+Progress shows on the tower as each goal moves.
 
-If you work on API gateways or PDF internals, [open an issue](https://github.com/DanSha007/DanSha007/issues) and tell me what you're stuck on.
+Stuck on an API gateway or something odd inside a PDF? [Open an issue](https://github.com/DanSha007/DanSha007/issues).

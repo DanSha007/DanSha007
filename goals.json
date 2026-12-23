@@ -1,6 +1,6 @@
 {"year": 2027, "goals": [
- {"name": "Release", "what": "Open-source one part of the PDF editor", "start": "01-01", "due": "03-31", "done": 0, "target": 1},
- {"name": "Contribute", "what": "Merged pull requests in projects I don't own", "start": "01-01", "due": "12-31", "done": 0, "target": 12},
- {"name": "Write", "what": "Technical posts on API gateways and KQL", "start": "02-01", "due": "10-31", "done": 0, "target": 6},
- {"name": "Reach", "what": "Stars on a single repository", "start": "04-01", "due": "12-31", "done": 0, "target": 100}
+ {"name": "Release", "short": "Open-source part of the PDF editor", "what": "Open-source one part of the PDF editor", "due": "03-31", "done": 0, "target": 1},
+ {"name": "Write", "short": "Posts on API gateways and KQL", "what": "Technical posts on API gateways and KQL", "due": "10-31", "done": 0, "target": 6},
+ {"name": "Contribute", "short": "Merged PRs in other projects", "what": "Merged pull requests in projects I don't own", "due": "12-31", "done": 0, "target": 12},
+ {"name": "Reach", "short": "Stars on a single repository", "what": "Stars on a single repository", "due": "12-31", "done": 0, "target": 100}
 ]}
